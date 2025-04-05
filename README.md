@@ -1,6 +1,6 @@
 ### About Me
-Hi, I'm Luna. I'm a college student and hobbyist compsci nerd who does some stuff occasionally.
-(You can also call me Athena)
+Hi, I'm Amelia. I'm a college student and hobbyist compsci nerd who does some stuff occasionally.
+(You can also call me Luna or Athena)
 
 - I'm still learning stuff
 - I have Autism and ADHD, please be patient
