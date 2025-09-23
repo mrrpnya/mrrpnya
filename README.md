@@ -1,5 +1,5 @@
 ### About Me
-Hi, I'm Mellie. I'm a college student and hobbyist compsci nerd who does some stuff occasionally.
+Hi, I'm Valerie. I'm a college student and hobbyist compsci nerd who does some stuff occasionally.
 (You can also call me Luna, Athena, Amelia, or Mel)
 
 - I'm still learning stuff
