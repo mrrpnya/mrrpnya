@@ -4,7 +4,7 @@ Hi, I'm Valerie. I'm a college student and hobbyist compsci nerd who does some s
 
 - I'm still learning stuff
 - I have Autism and ADHD, please be patient
-- 🏳️‍⚧️ I'm a transgender woman - See my [pronouns.page](https://en.pronouns.page/@Mraow) for some up-to-date terms, pronouns, etc I'll be using here.
+- 🏳️‍⚧️ See my [pronouns.page](https://en.pronouns.page/@Mraow) for some up-to-date terms, pronouns, etc I'll be using here.
 
 ### Skills & Technologies
 - **Languages**: C, C++, C#, Rust
