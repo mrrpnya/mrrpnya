@@ -1,7 +1,5 @@
 ### About Me
-Hi, I'm Florine. I'm a college student and hobbyist compsci nerd who does some stuff occasionally.
 
-- I'm still learning stuff
 - I have Autism and ADHD, please be patient
 - 🏳️‍⚧️ See my [pronouns.page](https://en.pronouns.page/@Mraow) for some up-to-date terms, pronouns, etc I'll be using here.
 
