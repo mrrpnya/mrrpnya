@@ -11,9 +11,9 @@
 
 ### Badges!
 
-![trans rights!](https://isabelroses.com/static/badges/badges/transnow.png)
+![trans rights!](./badges/ic-mos-inside.png)
 ![progress pride](https://raw.githubusercontent.com/TheFelidae/88x31/refs/heads/main/images/pride/badge_progress.png?raw=true)
-![queercoded](./badges/badges/queercoded.webp)
+![queercoded](./badges/queercoded.webp)
 ![transfeminine](https://github.com/mrrpnya/88x31/blob/main/images/pride/badge_transfem.gif?raw=true)
 ![transgender](https://github.com/mrrpnya/88x31/blob/main/images/pride/badge_transgender.gif?raw=true)
 
