@@ -1,13 +1,10 @@
-### About Me
+## Bonjour :3
 
-- I have Autism and ADHD, please be patient
+- I have autism, anxiety and ADHD, please be patient
 - 🏳️‍⚧️ See my [pronouns.page](https://en.pronouns.page/@Mraow) for some up-to-date terms, pronouns, etc I'll be using here.
 
-### Skills & Technologies
-- **Languages**: C, C++, C#, Rust, TypeScript
-- **Frameworks**: NextJS, React, Vite
-- **Tools**: Git, Docker, VSCodium
-- **OS**: Debian 13 "Trixie"
+[![Skills](https://skillicons.dev/icons?i=c,cpp,cs,cmake,rust,java,kotlin,git,ts,html,css,vite,react,svelte,graphql,nix,py,deno,bevy,godot,debian,arch,linux,raspberrypi,redis,tauri,tailwind,vscodium,actix,grafana,dotnet,bash&perline=12)](https://skillicons.dev)
+
 
 ### Badges!
 
