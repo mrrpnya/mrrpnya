@@ -1,17 +1,22 @@
-## Bonjour :3
+# toki :3
+
+![Disabled](./badges/imvu/disabled.gif)
+![Furry](./badges/imvu/furry1.gif)
+![Teto](./badges/imvu/Badge_Kasane_Teto.gif)
+![Sylveon](./badges/imvu/Badge_Sylveon_2.gif)
+
 
 - 🧠 I have autism, anxiety and ADHD, please be patient
 - 🏳️‍⚧️ See my [pronouns.page](https://en.pronouns.page/@Mraow) for some up-to-date terms, pronouns, etc I'll be using here.
 
-### Skills
+## Skills
 
 [![Skills](https://skillicons.dev/icons?i=c,cpp,cs,cmake,rust,java,kotlin,git,ts,html,css,vite,react,svelte,graphql,nix,py,deno,bevy,godot,debian,arch,linux,raspberrypi,redis,tauri,tailwind,vscodium,actix,grafana,dotnet,bash&perline=12)](https://skillicons.dev)
 
-### Badges!
+## Badges
 
 ![trans rights!](./badges/ic-mos-inside.png)
-![progress pride](https://raw.githubusercontent.com/TheFelidae/88x31/refs/heads/main/images/pride/badge_progress.png?raw=true)
+![progress pride](./badges/pride_progress.png)
 ![queercoded](./badges/queercoded.webp)
-![transfeminine](https://github.com/mrrpnya/88x31/blob/main/images/pride/badge_transfem.gif?raw=true)
-![transgender](https://github.com/mrrpnya/88x31/blob/main/images/pride/badge_transgender.gif?raw=true)
-
+![transfeminine](./badges/pride_transfem.gif)
+![transgender](./badges/pride_transgender.gif)
